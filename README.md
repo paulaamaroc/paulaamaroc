@@ -4,8 +4,10 @@
   Estudiante de 4.º de <b>Ingeniería Informática – Ingeniería del Software</b> en la Universidad de Sevilla 🇪🇸<br>
 </p>
 
-  <a href="www.linkedin.com/in/paula-amaro-calderón"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<p align="center">
+  <a href="https://www.linkedin.com/in/paula-amaro-calder%C3%B3n/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:paulaamarocalderon@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+
 </p>
 
 
