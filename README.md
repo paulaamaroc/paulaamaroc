@@ -58,9 +58,8 @@
 |---|---|---|
 | 🥗 [**Macrolyze**](https://github.com/paulaamaroc/Macrolyze) | Aplicación web para monitorizar la nutrición | DevOps: diseñé e implementé el pipeline completo de **CI/CD** y desarrollé funcionalidades y pruebas |
 | 🛵 [**DeliverUS**](https://github.com/IISSI2-IS-2025/group-project-flx0814) | Aplicación web de pedidos a domicilio, en equipo | Base de datos y funcionalidades de **frontend y backend** |
+| 🧩 **GitMiner** · [GitMiner](https://github.com/paulaamaroc/GitMiner-AISS) · [GitHubMiner](https://github.com/paulaamaroc/GithubMiner-AISS) · [BitbucketMiner](https://github.com/paulaamaroc/BitbucketMiner-AISS) | Sistema de microservicios en Java que extrae proyectos, commits, issues y comentarios de GitHub y Bitbucket y los centraliza en una API REST (asignatura AISS) | Desarrollo en equipo de 5 personas: integración con las APIs de GitHub y Bitbucket |
 
-
-También formé parte del equipo de comunicación de **InnoSoft Days**, un evento de tecnología, innovación, programación e IA organizado por y para estudiantes.
 
 ### 🌐 Idiomas
 
